@@ -26,11 +26,11 @@ class SpbhlClient(
                 matchDtoList.addAll(
                         matchRows.map {
                             val tournament = it.select("td:nth-child(1)").text()
-                            val date = it.select("td:nth-child(4)").text()
-                            val time = it.select("td:nth-child(5)").text()
-                            val arena = it.select("td:nth-child(6)").text()
-                            val teams = it.select("td:nth-child(7)").text()
-                            val score = it.select("td:nth-child(8)").text()
+                            val date = it.select("td:nth-child(3)").text()
+                            val time = it.select("td:nth-child(4)").text()
+                            val arena = it.select("td:nth-child(5)").text()
+                            val teams = it.select("td:nth-child(6)").text()
+                            val score = it.select("td:nth-child(7)").text()
                             SpbhlMatchDto(tournament, date, time, arena, teams, score)
                         }
                 )
